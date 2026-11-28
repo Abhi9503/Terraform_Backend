@@ -18,4 +18,4 @@ steps:
     azureSubscription: 'Connection-1'
     scriptType: bash
     scriptLocation: scriptPath
-    scriptPath: 'TF_Backend/create_backend.sh'
+    scriptPath: './create_backend.sh'
