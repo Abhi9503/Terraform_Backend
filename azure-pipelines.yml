@@ -1,0 +1,14 @@
+trigger:
+- master
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- task: AzureCLI@2
+  displayName: 'Create Backend Storage'
+  inputs:
+    azureSubscription: 'Connection-1'
+    scriptType: bash
+    scriptLocation: scriptPath
+    scriptPath: 'TF_Backend\create_backend.sh'
